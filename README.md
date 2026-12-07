@@ -1,8 +1,8 @@
-# Nguyen Nam Phong
+<h1>Nguyen Nam Phong</h1>
 
-Just a random guy who values maintainable software and high-performance applications, aiming to become a Backend Engineer in Japan.
+<p>Just a random guy who values maintainable software and high-performance applications, aiming to become a Backend Engineer in Japan.</p>
 
-## Tech Stack
+<h2>Tech Stack</h2>
 
 <table>
   <tr>
@@ -10,7 +10,7 @@ Just a random guy who values maintainable software and high-performance applicat
       <strong>Interest</strong>
       <br/><br/>
 
-      <strong>Frontend & Desktop</strong>
+      <strong>Frontend &amp; Desktop</strong>
       <br/>
       <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/SolidJS-2C4F7C?style=for-the-badge&logo=solid&logoColor=white" />
@@ -19,7 +19,7 @@ Just a random guy who values maintainable software and high-performance applicat
       <img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black" />
 
       <br/><br/>
-      <strong>Systems & Other Languages</strong>
+      <strong>Systems &amp; Other Languages</strong>
       <br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
@@ -36,7 +36,7 @@ Just a random guy who values maintainable software and high-performance applicat
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 
       <br/><br/>
-      <strong>Backend & Database</strong>
+      <strong>Backend &amp; Database</strong>
       <br/>
       <img src="https://img.shields.io/badge/Actix_Web-000000?style=for-the-badge&logo=rust&logoColor=white" />
       <img src="https://img.shields.io/badge/Axum-000000?style=for-the-badge&logo=rust&logoColor=white" />
@@ -55,9 +55,11 @@ Just a random guy who values maintainable software and high-performance applicat
   </tr>
 </table>
 
-## Current Status
+<h2>Current Status</h2>
 
-- **University:** University of Information Technology (UIT)
-- **Major:** Information Technology (Vietnam–Japan Program)
-- **Current Year:** Third-year student
-- **Expected Graduation:** 2028
+<ul>
+  <li><strong>University:</strong> University of Information Technology (UIT)</li>
+  <li><strong>Major:</strong> Information Technology (Vietnam–Japan Program)</li>
+  <li><strong>Current Year:</strong> Third-year student</li>
+  <li><strong>Expected Graduation:</strong> 2028</li>
+</ul>
