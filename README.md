@@ -2,7 +2,7 @@
 
 Just a random guy you can see anywhere, who values maintainable software and high-performance applications.
 
-My future goal is to work in Japan as a Backend Engineer.
+I'm currently a third-year Information Technology student at the University of Information Technology (UIT), Vietnam–Japan Program, and my goal is to work in Japan as a Backend Engineer.
 
 ## Tech Stack
 
