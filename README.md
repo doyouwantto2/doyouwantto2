@@ -1,6 +1,8 @@
 # Nguyen Nam Phong
 
-A third-year student at the University of Information Technology (UIT) who intends to work in Japan as a Backend Engineer.
+Just a random guy you can see anywhere, who values maintainable software and high-performance applications.
+
+My future goal is to work in Japan as a Backend Engineer.
 
 ## Tech Stack
 
