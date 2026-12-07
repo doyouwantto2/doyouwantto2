@@ -1,4 +1,4 @@
-# Nguyen Nam Phong
+## Nguyen Nam Phong
 
 Just a random third-year IT student who values maintainable software and high-performance applications, with the goal of becoming a Backend Engineer in Japan.
 
