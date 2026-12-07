@@ -1,7 +1,5 @@
 # Nguyen Nam Phong
 
-Just a random guy you can see anywhere, who values maintainable software and high-performance applications.
-
 A third-year student at the University of Information Technology (UIT) who intends to work in Japan as a Backend Engineer.
 
 ## Tech Stack
