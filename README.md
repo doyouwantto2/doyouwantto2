@@ -1,4 +1,4 @@
-# Nguyen Nam Phong
+## Nguyen Nam Phong
 
 Just a random guy who values maintainable software and high-performance applications, aiming to become a Backend Engineer in Japan.
 
