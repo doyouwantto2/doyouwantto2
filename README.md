@@ -1,8 +1,6 @@
 # Nguyen Nam Phong
 
-Just a random guy you can see anywhere, who values maintainable software and high-performance applications.
-
-My future goal is to work in Japan as a Backend Engineer.
+Just a random third-year IT student who values maintainable software and high-performance applications, with the goal of becoming a Backend Engineer in Japan.
 
 ## Tech Stack
 
